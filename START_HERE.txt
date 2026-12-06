@@ -1,0 +1,15 @@
+AI RESUME ANALYZER - how to run
+================================
+1. Install Python 3.10 or newer from https://www.python.org/downloads/
+   (on Windows, tick "Add Python to PATH" in the installer).
+2. Windows: double-click  run.bat        Mac/Linux: run  ./run.sh
+   The first start installs everything (1-2 minutes); a browser tab opens at http://localhost:8501
+3. In the app's left sidebar:
+   - Easiest: choose "NLP only (no API key)" - works offline, no account needed.
+   - Best results: choose "Gemini" and paste a FREE API key from https://aistudio.google.com/apikey
+     (or copy .env.example to .env and put the key after GEMINI_API_KEY=).
+4. Tick "Use the sample resume", click "Load sample job description", then "Analyze Resume".
+   To use your own resume, upload a PDF or DOCX and paste a job description.
+
+Never share your API key with anyone or post it online.
+Details: see README.md

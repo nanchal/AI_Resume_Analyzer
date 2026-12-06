@@ -1,0 +1,40 @@
+Aarav Sharma
+aarav.sharma@example.com | +91 98765 43210 | linkedin.com/in/aarav-sharma | github.com/aaravsharma
+Professional Summary
+Aspiring Software Engineer with hands-on experience building automation tools, backend services, and AI-enabled applications through internships and 4 real-world projects. Skilled in Python, Java, SQL, and PostgreSQL.
+
+Education
+B.Tech in Computer Science and Engineering, UPES, Dehradun | CGPA : 7.54/10 Aug 2023 - May 2027
+12th, CBSE, Delhi Public School, Gurugram | Percentage : 80.00% Apr 2022 - Mar 2023
+10th, CBSE, Delhi Public School, Gurugram | Percentage : 94.60% Apr 2020 - Mar 2021
+
+Technical Skills
+• Programming/Scripting Languages: Python, Java, C++, JavaScript
+• Web Technologies: HTML, CSS • Database: SQL, PostgreSQL, MongoDB
+• Tools: Git, GitHub, REST APIs, MS Excel
+
+Internships
+• Underneat | Duration: 9 Weeks June 2026 - Today
+Skills Learnt: Python, Web Scraping, Data Analysis, MS Excel, SQL, Automation
+o Developed automated web scraping solutions, analyzed product data to generate business insights, and recommended products based on market trends.
+o Built an automated email alert tracker and supported Shopify backend with UI enhancements and issue resolution.
+• Masheye Infotech Pvt Ltd | June 2025 - July 2025
+Skills Learnt: Debugging, Teamwork, PostgreSQL, Git/GitHub, Backend Handling
+o Managed backend integration, building APIs for message storage and data retrieval, fixing UI.
+o Worked on database management using PostgreSQL, including data manipulation, maintaining efficient storage.
+
+Projects
+KrishiAI - farming chatbot | Sep 2025
+o Built a chatbot that answers farmer queries about crops using an LLM and a Django backend.
+o Integrated weather APIs and stored conversations in MongoDB.
+Expense Tracker
+o A Python app to track expenses with charts.
+Movie Recommender | Jan 2025
+o Developed a content-based movie recommendation system using scikit-learn and Pandas, evaluated on 10,000 ratings.
+
+Certifications
+• Python for Everybody - Coursera
+• SQL Fundamentals - HackerRank
+
+Achievements
+• Finalist in the university hackathon 2025 (top 10 of 120 teams)

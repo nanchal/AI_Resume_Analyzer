@@ -1,0 +1,22 @@
+About the Role:
+We are looking for a motivated and analytical Data Analyst to join our team. The candidate will be responsible for collecting, cleaning, analyzing, and visualizing data to support business decisions.
+
+Responsibilities:
+- Collect, clean and analyze large datasets using Python, SQL and Excel
+- Build interactive dashboards and reports in Power BI or Tableau
+- Apply statistics and data analysis techniques to identify trends and insights
+- Collaborate with cross-functional teams and communicate findings to stakeholders
+
+Requirements:
+- Bachelor's degree in Computer Science, Statistics, Engineering or a related field
+- 1+ years of experience in data analysis (internships count)
+- Strong proficiency in Python, SQL and Microsoft Excel
+- Hands-on experience with Pandas and NumPy for data cleaning
+- Experience with data visualization tools such as Power BI or Tableau
+- Good understanding of statistics
+- Strong communication and problem solving skills
+
+Preferred / Nice to have:
+- Exposure to Machine Learning and scikit-learn
+- Knowledge of Git and version control
+- Experience with ETL pipelines or cloud platforms (AWS, Azure)
